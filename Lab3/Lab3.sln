@@ -1,0 +1,64 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Task1", "Task1\Task1.csproj", "{11DDD5C0-618E-462D-8E88-AAD793A77CDD}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Task1Tests", "Task1Tests\Task1Tests.csproj", "{D102DD8C-074D-4330-8A69-75775134B9A9}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Task2", "Task2\Task2.csproj", "{F9E3870C-2E19-4CE3-9A80-43ADE5D9ECDA}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Task2Tests", "Task2Tests\Task2Tests.csproj", "{88095988-45DF-4B0D-8FB8-C194DC21E2E0}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Task3", "Task3", "{4887E165-8879-4084-A549-CB3637ACD416}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Marketplace.Core", "Task3\Marketplace.Core\Marketplace.Core.csproj", "{BC6FA212-FDA0-4873-A7E8-BA5BD784532D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Marketplace.App", "Task3\Marketplace.App\Marketplace.App.csproj", "{D537533F-C4B5-4AF4-99C3-81DC71C8F7A4}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Task3Tests", "Task3Tests\Task3Tests.csproj", "{C1C78FB9-31B8-4F1A-9D52-563684CE2F15}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{11DDD5C0-618E-462D-8E88-AAD793A77CDD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{11DDD5C0-618E-462D-8E88-AAD793A77CDD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{11DDD5C0-618E-462D-8E88-AAD793A77CDD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{11DDD5C0-618E-462D-8E88-AAD793A77CDD}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D102DD8C-074D-4330-8A69-75775134B9A9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D102DD8C-074D-4330-8A69-75775134B9A9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D102DD8C-074D-4330-8A69-75775134B9A9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D102DD8C-074D-4330-8A69-75775134B9A9}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F9E3870C-2E19-4CE3-9A80-43ADE5D9ECDA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F9E3870C-2E19-4CE3-9A80-43ADE5D9ECDA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F9E3870C-2E19-4CE3-9A80-43ADE5D9ECDA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F9E3870C-2E19-4CE3-9A80-43ADE5D9ECDA}.Release|Any CPU.Build.0 = Release|Any CPU
+		{88095988-45DF-4B0D-8FB8-C194DC21E2E0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{88095988-45DF-4B0D-8FB8-C194DC21E2E0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{88095988-45DF-4B0D-8FB8-C194DC21E2E0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{88095988-45DF-4B0D-8FB8-C194DC21E2E0}.Release|Any CPU.Build.0 = Release|Any CPU
+		{BC6FA212-FDA0-4873-A7E8-BA5BD784532D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BC6FA212-FDA0-4873-A7E8-BA5BD784532D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BC6FA212-FDA0-4873-A7E8-BA5BD784532D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BC6FA212-FDA0-4873-A7E8-BA5BD784532D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D537533F-C4B5-4AF4-99C3-81DC71C8F7A4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D537533F-C4B5-4AF4-99C3-81DC71C8F7A4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D537533F-C4B5-4AF4-99C3-81DC71C8F7A4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D537533F-C4B5-4AF4-99C3-81DC71C8F7A4}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C1C78FB9-31B8-4F1A-9D52-563684CE2F15}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C1C78FB9-31B8-4F1A-9D52-563684CE2F15}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C1C78FB9-31B8-4F1A-9D52-563684CE2F15}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C1C78FB9-31B8-4F1A-9D52-563684CE2F15}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{BC6FA212-FDA0-4873-A7E8-BA5BD784532D} = {4887E165-8879-4084-A549-CB3637ACD416}
+		{D537533F-C4B5-4AF4-99C3-81DC71C8F7A4} = {4887E165-8879-4084-A549-CB3637ACD416}
+	EndGlobalSection
+EndGlobal
